@@ -3,19 +3,19 @@
 **Autonomous modes** are a menu of predefined robot operations. Each mode is composed of operational blocks strung together sequentially with the intention of reaching a goal such as moving the robot from one position to another or finding an object, picking it up, and placing it in a container. Each operational block can be modified with parameters.
 
 ### Operational Blocks
-1. **Reset** the robot to a predefined state (e.g. arms down and closed).
+1. **Reset** the robot to a predefined state (e.g. not moving, arms down and closed).
 1. **Wait** t seconds maintaining the robot's physical current state.
 1. **Move Forward** t seconds or x meters.
 1. **Move Backward** t seconds or x meters.
 1. **Turn Right** t seconds or x degrees.
 1. **Turn Left** t seconds or x degrees.
-
+1. **Stop** the robot. If it is moving, stop moving. Otherwise leave it in it's current state (e.g. arms up).
 
 ### Autonomous Mode 1
 
 The goal is to simply move the robot, positioned facing the _Auto Zone_, into the _Auto Zone_.
 
-1. Reset
 1. Wait X seconds
+1. Reset
 1. Move Forward X seconds
-
+1. Reset
