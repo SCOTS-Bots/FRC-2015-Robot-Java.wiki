@@ -30,13 +30,13 @@
 |:------|:-----|:-------|  
 |Joy Stick|Forward|_Left Drive Train_ forward|
 ||Backward|_Left Drive Train_ reverse|
-|Trigger|Press|_Camera_ on|
+|Trigger|Press|No Operation|
 
 #### Right Joy Stick
 |Control|Action|Reaction|
 |:------|:-----|:-------|  
 |Joy Stick|Forward|_Right Drive Train_ forward|
 ||Backward|_Right Drive Train_ reverse|
-|Trigger|Press|_Camera_ off|
+|Trigger|Press|No Operation|
 
 ![](http://www.team358.org/files/programming/ControlSystem2015-2019/images/XBoxControlMapping.jpg)
