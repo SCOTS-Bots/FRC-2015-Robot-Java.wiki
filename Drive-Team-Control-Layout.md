@@ -40,3 +40,5 @@
 |Trigger|Press|No Operation|
 
 ![](http://www.team358.org/files/programming/ControlSystem2015-2019/images/XBoxControlMapping.jpg)
+
+![](http://team358.org/files/programming/ControlSystem2009-/Extreme_3D_Pro.png)
