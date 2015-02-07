@@ -13,7 +13,7 @@
 
 ### Autonomous Mode 1
 
-The goal is to simply move the robot, positioned facing the _Auto Zone_, into the _Auto Zone_.
+This is the simplest mode. With the robot positioned facing the _Auto Zone_ a known distance away, move the robot into the _Auto Zone_.
 
 1. Wait X seconds
 1. Reset
