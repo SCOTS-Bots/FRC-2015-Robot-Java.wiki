@@ -25,7 +25,7 @@
 
 |I/O    |PORT   |Device |Type|System|
 |:------|:------|:------|:---|:-----|
-|Can||Arm Open/Close Motor|Pneumatic|Lift|
+|CAN||Arm Open/Close Motor|Pneumatic|Lift|
 |Relay|0|
 ||1|
 ||2|
