@@ -37,7 +37,10 @@
 |:------|:-----|:-------|  
 |Joy Stick|Forward|_Right Drive Train_ forward|
 ||Backward|_Right Drive Train_ reverse|
-|Trigger|Press|No Operation|
+|Button 1 (Trigger)|Press|No Operation|
+|Axis 3 (Throttle)|Set Position|No Operation|
+|Button 4|Push|Half Speed|
+|Button 5|Push|Full Speed|
 
 ![](http://www.team358.org/files/programming/ControlSystem2015-2019/images/XBoxControlMapping.jpg)
 
