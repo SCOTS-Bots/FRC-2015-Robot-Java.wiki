@@ -9,6 +9,7 @@
 ||7|
 ||8|
 ||9|
+
 |I/O    |PORT   |Device |Type|System|
 |:------|:------|:------|:---|:-----|
 |DIO|0|
@@ -21,6 +22,7 @@
 ||7|
 ||8|
 ||9|
+
 |I/O    |PORT   |Device |Type|System|
 |:------|:------|:------|:---|:-----|
 |Can||Arm Open/Close Motor|Pneumatic|Lift|
