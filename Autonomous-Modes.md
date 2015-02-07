@@ -1,6 +1,4 @@
-# Autonomous Modes 
-
-Autonomous modes are a menu of predefined robot operations. Each mode is composed of operational blocks strung together sequentially with the intention of reaching a goal such as moving the robot from one position to another or finding an object, picking it up, and placing it in a container. Each operational block can be modified with parameters.
+**Autonomous modes** are a menu of predefined robot operations. Each mode is composed of operational blocks strung together sequentially with the intention of reaching a goal such as moving the robot from one position to another or finding an object, picking it up, and placing it in a container. Each operational block can be modified with parameters.
 
 ## Operational Blocks
 1. **Reset** the robot to a predefined state (e.g. arms down and closed).
