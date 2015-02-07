@@ -6,10 +6,10 @@
 ||Left|No Operation|
 ||Right|No Operation|
 ||Press Down|No Operation|
-|Right Trigger|Press Down|close _Arms_|
-|Left Trigger|Press Down|open _Arms_|
-|Left Button|Press Down|No Operation|
-|Right Botton|Press Down|No Operation|
+|Right Trigger|Press Down|No Operation|
+|Left Trigger|Press Down|No Operation|
+|Left Button|Press Down|open _Arms_|
+|Right Botton|Press Down|close _Arms_|
 |Right Joy Stick|Forward|extend _Arms_|
 ||Backward|retract _Arms_|
 ||Right|No Operation|
