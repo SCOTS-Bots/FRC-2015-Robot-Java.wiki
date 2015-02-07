@@ -1,13 +1,16 @@
-PWM:20 (10 dedicated on PWM Rail, 10 shared on MXP)
-DIO:26 (10 dedicated on DIO Rail, 16 shared on MXP)
-Relay:4 Dual-output channels (FWD/REV)
-Analog: 8 Analog Inputs, 0v-5V, 12-bit 500 thousand samples per second
-Analog: 2 Analog Outputs, 0v-5V, 12-bit 340 thousand samples per seconds 
-Serial: i2c, RS-232, TTL, SPI
-USB 2.0
-
-|I/O    |PORT   |Device |
-|:------|:------|:------|
+|I/O    |PORT   |Device |Type|System|
+|:------|:------|:------|:---|:-----|
+|PWM|0|Right Motor|Victor|Right Drive Train|
+||1|Left Motor|Victor|Left Drive Train|
+||2|Winch Motor|Victor|Lift|
+||4|Arm Extension Motor|Victor|Lift
+||5|
+||6|
+||7|
+||8|
+||9|
+|I/O    |PORT   |Device |Type|System|
+|:------|:------|:------|:---|:-----|
 |DIO|0|
 ||1|
 ||2|
@@ -18,22 +21,15 @@ USB 2.0
 ||7|
 ||8|
 ||9|
-|PWM|0|
-||1|
-||2|
-||3|
-||4|
-||5|
-||6|
-||7|
-||8|
-||9|
+|I/O    |PORT   |Device |Type|System|
+|:------|:------|:------|:---|:-----|
+|Can||Arm Open/Close Motor|Pneumatic|Lift|
 |Relay|0|
 ||1|
 ||2|
 ||3|
-|Analog In|0|
-||1|
+|Analog In|0|Gyroscope|Turn Angle|Stearing
+||1|Gyroscope|Turn Speed|Stearing
 ||2|
 ||3|
 
