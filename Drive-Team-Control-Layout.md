@@ -39,4 +39,3 @@
 ||Backward|_Right Drive Train_ reverse|
 |Trigger|Press|_Camera_ off|
 
-![Logitech Gamepad F310](http://team358.org/files/programming/ControlSystem2009-/Logitech-F310_ControlMapping.png)
