@@ -20,6 +20,10 @@
 ||Right|No Operation|
 ||Left|No Operation|
 ||Press Down|No Operation|
+|Y Button|Press Down|No Operation|
+|X Button|Press Down|No Operation|
+|A Button|Press Down|No Operation|
+|B Button|Press Down|No Operation|
 
 #### Left Joy Stick
 |Control|Action|Reaction|
