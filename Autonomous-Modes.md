@@ -16,8 +16,10 @@
 1. **Pick Up Container** and raise it t seconds or x meters high.
 1. **Set Down Container**
  
+### Pick Up Tote
 
-### Simple Autonomous Mode
+### Autonomous Modes
+#### Simple Autonomous Mode
 
 This is the simplest mode. With the robot positioned facing the _Auto Zone_ a known distance away, move the robot into the _Auto Zone_.
 
@@ -26,4 +28,4 @@ This is the simplest mode. With the robot positioned facing the _Auto Zone_ a kn
 1. Move Forward X seconds
 1. Reset
 
-### Pick Up Tote
+
