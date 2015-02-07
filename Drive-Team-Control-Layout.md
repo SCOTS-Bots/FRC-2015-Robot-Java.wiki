@@ -25,14 +25,14 @@
 |A Button|Press Down|No Operation|
 |B Button|Press Down|No Operation|
 
-#### Left Joy Stick
+#### Left Joy Stick - Logitech Attack 3
 |Control|Action|Reaction|
 |:------|:-----|:-------|  
 |Joy Stick|Forward|_Left Drive Train_ forward|
 ||Backward|_Left Drive Train_ reverse|
 |Trigger|Press|No Operation|
 
-#### Right Joy Stick
+#### Right Joy Stick - Logitech Attack 3
 |Control|Action|Reaction|
 |:------|:-----|:-------|  
 |Joy Stick|Forward|_Right Drive Train_ forward|
