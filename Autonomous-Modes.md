@@ -16,7 +16,7 @@
 1. **Pick Up Container** and raise it t seconds or x meters high.
 1. **Set Down Container**
  
-### Pick Up Tote
+#### Pick Up Tote
 
 ### Autonomous Modes
 #### Simple Autonomous Mode
