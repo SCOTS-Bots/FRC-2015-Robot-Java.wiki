@@ -1,8 +1,8 @@
 #### Hand Controller - Logitech Gamepad F310
 |Control|Action|Reaction|
 |:------|:-----|:-------|  
-|D-pad|Forward|_Lift_ up| 
-||Backward|_Lift_ down|
+|D-pad|Forward|Up Shift _Lift_ Transmission| 
+||Backward|Down Shift _Left_ Transmission|
 ||Left|_Lift_ quarter speed|
 ||Right|_Lift_ half speed|
 ||Press Down|No Operation|
@@ -15,8 +15,8 @@
 ||Right|No Operation|
 ||Left|No Operation|
 ||Press Down|No Operation|
-|Left Joy Stick|Forward|No Operation|
-||Backward|No Operation|
+|Left Joy Stick|Forward|_Lift_ up|
+||Backward|_Lift_ down|
 ||Right|No Operation|
 ||Left|No Operation|
 ||Press Down|No Operation|
@@ -39,8 +39,8 @@
 ||Backward|_Right Drive Train_ reverse|
 |Button 1 (Trigger)|Press|No Operation|
 |Axis 3 (Throttle)|Set Position|No Operation|
-|Button 4|Push|Half Speed|
-|Button 5|Push|Full Speed|
+|Button 4|Push|Half Drive Speed|
+|Button 5|Push|Full Drive Speed|
 
 ![](http://www.team358.org/files/programming/ControlSystem2015-2019/images/XBoxControlMapping.jpg)
 
