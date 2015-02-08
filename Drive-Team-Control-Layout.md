@@ -3,8 +3,8 @@
 |:------|:-----|:-------|  
 |D-pad|Forward|_Lift_ up| 
 ||Backward|_Lift_ down|
-||Left|No Operation|
-||Right|No Operation|
+||Left|_Lift_ quarter speed|
+||Right|_Lift_ half speed|
 ||Press Down|No Operation|
 |Right Trigger|Press Down|No Operation|
 |Left Trigger|Press Down|No Operation|
