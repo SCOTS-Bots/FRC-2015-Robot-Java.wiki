@@ -3,6 +3,7 @@
 |PWM|0|Right Motor|Victor|Right Drive Train|
 ||1|Left Motor|Victor|Left Drive Train|
 ||2|Winch Motor|Victor|Lift|
+||3||||
 ||4|Arm Extension Motor|Victor|Lift|
 ||5|Lift Encoder A Channel|Position|Lift|
 ||6|Lift Encoder B Channel|Direction|Lift|
