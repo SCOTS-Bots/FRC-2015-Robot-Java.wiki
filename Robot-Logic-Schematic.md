@@ -6,7 +6,7 @@
 ||4|Arm Extension Motor|Victor|Lift|
 ||5|Lift Encoder A Channel|Position|Lift|
 ||6|Lift Encoder B Channel|Direction|Lift|
-||7|
+||7|Lift Trans Servo|Transmission|Lift|
 ||8|
 ||9|
 
