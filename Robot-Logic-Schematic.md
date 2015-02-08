@@ -3,13 +3,13 @@
 |PWM|0|Right Motor|Victor|Right Drive Train|
 ||1|Left Motor|Victor|Left Drive Train|
 ||2|Winch Motor|Victor|Lift|
-||3||||
-||4|Arm Extension Motor|Victor|Lift|
+||3|Arm Extension Motor|Victor|Lift|
+||4||||
 ||5|Lift Encoder A Channel|Position|Lift|
 ||6|Lift Encoder B Channel|Direction|Lift|
-||7|Lift Trans Servo|Transmission|Lift|
-||8|
-||9|
+||7|Lift Transmission Servo|Servo|Lift|
+||8|Drive Encoder|A Channel|Position|Y-Axis Distance|
+||9|Drive Encoder|
 
 |I/O    |PORT   |Device |Type|System|
 |:------|:------|:------|:---|:-----|
