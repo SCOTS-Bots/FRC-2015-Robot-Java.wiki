@@ -8,8 +8,8 @@
 ||5|Lift Encoder A Channel|Position|Lift|
 ||6|Lift Encoder B Channel|Direction|Lift|
 ||7|Lift Transmission Servo|Servo|Lift|
-||8|Drive Encoder|A Channel|Position|Y-Axis Distance|
-||9|Drive Encoder|
+||8|Drive Encoder|A Channel|Position|Y-Axis Motion Sensor|
+||9|Drive Encoder|B Channel|Direction|Y-Axis Motion Sensor|
 
 |I/O    |PORT   |Device |Type|System|
 |:------|:------|:------|:---|:-----|
