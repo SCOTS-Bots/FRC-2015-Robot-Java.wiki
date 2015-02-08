@@ -8,13 +8,11 @@
 1. **Wait** t seconds maintaining the robot's physical current state.
 1. **Move Forward** t seconds or x meters.
 1. **Move Backward** t seconds or x meters.
-1. **Turn Right** t seconds or x degrees.
-1. **Turn Left** t seconds or x degrees.
-1. **Stop** the robot. If it is moving, stop moving. Otherwise leave it in it's current state (e.g. arms up).
+1. **Turn** x degrees.
 1. **Pick Up Tote** and raise it t seconds or x meters high. 
 1. **Set Down Tote** 
-1. **Pick Up Container** and raise it t seconds or x meters high.
-1. **Set Down Container**
+1. **Pick Container Up** and raise it t seconds or x meters high.
+1. **Set Container Down**
  
 #### Pick Up Tote
 
