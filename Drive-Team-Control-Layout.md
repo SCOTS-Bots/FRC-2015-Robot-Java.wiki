@@ -20,9 +20,9 @@
 ||Right|No Operation|
 ||Left|No Operation|
 ||Press Down|No Operation|
-|Y Button|Press Down|No Operation|
+|Y Button|Press Down|Raise _Lift_ one position|
 |X Button|Press Down|No Operation|
-|A Button|Press Down|No Operation|
+|A Button|Press Down|Lower _Lift_ one position|
 |B Button|Press Down|No Operation|
 
 #### Left Joy Stick - Logitech Attack 3
