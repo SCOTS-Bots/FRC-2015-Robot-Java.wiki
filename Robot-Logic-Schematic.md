@@ -1,28 +1,28 @@
 |I/O    |PORT   |Device |Type|System|
 |:------|:------|:------|:---|:-----|
-|PWM|0|Right Motor|Victor|Right Drive Train|
+|PWM|0|Winch Motor|Victor|Lift|
 ||1|Left Motor|Victor|Left Drive Train|
-||2|Winch Motor|Victor|Lift|
-||3|Arm Extension Motor|Victor|Lift|
+||2|Right Motor|Victor|Right Drive Train|
+||3||||
 ||4||||
-||5|Lift Encoder A Channel|Position|Lift|
-||6|Lift Encoder B Channel|Direction|Lift|
-||7|Lift Transmission Servo|Servo|Lift|
-||8|Drive Encoder|A Channel|Position|Y-Axis Motion Sensor|
-||9|Drive Encoder|B Channel|Direction|Y-Axis Motion Sensor|
+||5||||
+||6||||
+||7||||
+||8||||
+||9||||
 
 |I/O    |PORT   |Device |Type|System|
 |:------|:------|:------|:---|:-----|
-|DIO|0|Position 0 Sensor|Hall Effect Sensor|Lift|
-||1|Retracted Arm Sensor|Hall Effect Sensor|Arm|
-||2|Extended Arm Sensor|Hall Effect Sensor|Arm|
-||3|
-||4|
+|DIO|0|Lift Encoder A Channel|Position|Lift|
+||1|Lift Encoder B Channel|Direction|Lift|
+||2|Lift Bottom Limit|Hall Effect Sensor|Lift|
+||3|Lift Top Limit|Hall Effect Sensor|Lift|
+||4|Lift Bottom Limit Backup|Hall Effect Sensor|Lift|
 ||5|
 ||6|
-||7|
-||8|
-||9|
+||7|Lift Transmission Servo|Servo|Lift|
+||8|Drive Encoder|A Channel|Position|Y-Axis Motion Sensor|
+||9|Drive Encoder|B Channel|Direction|Y-Axis Motion Sensor|
 
 |I/O    |PORT   |Device |Type|System|
 |:------|:------|:------|:---|:-----|
