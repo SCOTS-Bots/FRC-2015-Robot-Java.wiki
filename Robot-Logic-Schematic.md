@@ -31,9 +31,9 @@
 ||1|
 ||2|
 ||3|
-|Analog In|0|Gyroscope|Turn Angle|Stearing
-||1|Gyroscope|Turn Speed|Stearing
-||2|
-||3|
+|Analog In|0|Gyroscope|Turn Angle|Stearing|
+||1|Gyroscope|Turn Speed|Stearing|
+||2|Switch|Bit 0|Autonomous Mode|
+||3|Switch|Bit 1|Autonomous Mode|
 
 ![roboRIO](http://www.uwinfirst.com/wp-content/uploads/2013/08/roboRIO-Specification-Flyer-12.png)
