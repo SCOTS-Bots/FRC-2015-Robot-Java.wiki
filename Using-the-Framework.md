@@ -55,6 +55,6 @@ public boolean usesCamera()
 //To be added soon.
 
 Any other help can be found below:<br>
-[WPILib Javadoc](http://first.wpi.edu/FRC/roborio/release/docs/java/)
+[WPILib Javadoc](http://first.wpi.edu/FRC/roborio/release/docs/java/) <br>
 [WPILib Tutorials](http://wpilib.screenstepslive.com/s/4485)
 
