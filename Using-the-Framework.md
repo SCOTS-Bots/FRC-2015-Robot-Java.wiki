@@ -3,7 +3,7 @@
 Create a new class and have it extend RobotHardware. <br>
 This is an abstract class so it should have methods that are required to be overridden.<br>
 
-`public class RobotHardwareTutorial extends Robot Hardware
+```public class RobotHardwareTutorial extends Robot Hardware
 {
     @Override
     public abstract void initialize()
@@ -23,4 +23,4 @@ This is an abstract class so it should have methods that are required to be over
     public abstract String getName()
     {
     }
-}`
+}```
