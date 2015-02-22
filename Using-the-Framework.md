@@ -26,6 +26,9 @@ public class RobotHardwareTutorial extends Robot Hardware
     }
 }
 ```
+Each method is pretty self explanatory. <br>
+getName() is used for displaying the name to the smartdashboard.
+addAutons is for creating autonomous strategies. See "Creating Auton Strategies".<br>
 <br>
 You can also optionally override logSmartDashboard() to log data to the SmartDashboard. Make sure to call the super() function. <br>
 
@@ -37,3 +40,21 @@ public void logSmartDashboard()
     super.logSmartDashboard();
 }
 ```
+<br>
+If you want to add a camera, simply override the usesCamera() method.
+
+```java
+@Override
+public boolean usesCamera()
+{
+    return true;
+}
+```
+<br>
+## Creating Auton Strategies
+//To be added soon.
+
+Any other help can be found below:<br>
+[WPILib Javadoc](http://first.wpi.edu/FRC/roborio/release/docs/java/)
+[WPILib Tutorials](http://wpilib.screenstepslive.com/s/4485)
+
