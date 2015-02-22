@@ -4,7 +4,7 @@ Create a new class and have it extend RobotHardware. <br>
 This is an abstract class so it should have methods that are required to be overridden.<br>
 
 ```java
-public class RobotHardwareTutorial extends Robot Hardware
+public class RobotHardwareTutorial extends RobotHardware
 {
     @Override
     public abstract void initialize()
@@ -27,8 +27,8 @@ public class RobotHardwareTutorial extends Robot Hardware
 }
 ```
 Each method is pretty self explanatory. <br>
-getName() is used for displaying the name to the smartdashboard.
-addAutons is for creating autonomous strategies. See "Creating Auton Strategies".<br>
+getName() is used for displaying the name to the smartdashboard.<br>
+addAutons() is for creating autonomous strategies. See "Creating Auton Strategies".<br>
 <br>
 You can also optionally override logSmartDashboard() to log data to the SmartDashboard. Make sure to call the super() function. <br>
 
