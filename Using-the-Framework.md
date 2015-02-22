@@ -28,7 +28,7 @@ public class RobotHardwareTutorial extends RobotHardware
 ```
 Each method is pretty self explanatory. <br>
 getName() is used for displaying the name to the smartdashboard.<br>
-addAutons() is for creating autonomous strategies. See "Creating Auton Strategies".<br>
+addAutons() is for creating autonomous strategies. See [Creating Auton Strategies](#Creating-Auton-Strategies).<br>
 <br>
 You can also optionally override logSmartDashboard() to log data to the SmartDashboard. Make sure to call the super() function. <br>
 
