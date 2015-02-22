@@ -1,0 +1,25 @@
+# Using the Framework
+## Creating a Robot
+Create a new class and have it extend RobotHardware. <br>
+This is an abstract class so it should have methods that are required to be overridden.<br><br>
+```public class RobotHardwareTutorial extends Robot Hardware
+{
+    @Override
+    public abstract void initialize()
+    {
+    }
+
+    @Override
+    public abstract void teleop()
+    {
+    }
+    @Override
+    public abstract void addAutons()
+    {
+    }
+
+    @Override
+    public abstract String getName()
+    {
+    }
+}```
