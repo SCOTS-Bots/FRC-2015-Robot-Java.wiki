@@ -26,3 +26,14 @@ public class RobotHardwareTutorial extends Robot Hardware
     }
 }
 ```
+<br>
+You can also optionally override logSmartDashboard() to log data to the SmartDashboard. Make sure to call the super() function. <br>
+
+```java 
+@Override
+public void logSmartDashboard()
+{
+    //Your Smartdashboard code here
+    super.logSmartDashboard();
+}
+```
