@@ -17,13 +17,32 @@
 #### Pick Up Tote
 
 ### Autonomous Modes
-#### Simple Autonomous Mode
+#### Mode A1: NoOp 
 
-This is the simplest mode. With the robot positioned facing the _Auto Zone_ a known distance away, move the robot into the _Auto Zone_.
+This is the simplest mode. The robot performs no operation. It is the embodiment of the "sound of one hand clapping".
 
-1. Wait X seconds
-1. Reset
+#### Mode A2: Move Forward into _Auto Zone_
+
+With the robot positioned facing the _Auto Zone_, with it's back to the _Alliance Wall_, move the robot into the _Auto Zone_.
+
 1. Move Forward X seconds
-1. Reset
 
+#### Mode B1: Pull _Tote_ into _Auto Zone_
 
+With the robot positioned facing the _Alliance Wall_, with it's back to the _Auto Zone_, grab a _Tote_ and back the robot into the _Auto Zone_.
+
+1. Open Arms
+1. Move Forward X seconds
+1. Close Arms
+1. Back Up X seconds
+
+#### Mode B2: Pickup _Container_ for _Trash_
+
+With the robot positioned facing the _Alliance Wall_, with it's back to the _Auto Zone_, grab a _Container_ and lift, then position to accept _Trash_. 
+
+1. Open Arms
+1. Move Forward X seconds
+1. Lift Arms X units high
+1. Close Arms
+1. Lift Arms X units high
+1. Move Forward X seconds
